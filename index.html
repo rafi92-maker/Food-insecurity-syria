@@ -1,1 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Insecurity in Syria</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f2eb;color:#26342c}
+header{background:#193329;color:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header strong{font-size:20px}
+nav a{color:white;text-decoration:none;margin-left:12px;font-size:13px}
+section{padding:65px 8%;scroll-margin-top:70px}
+.hero{min-height:550px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#101c19dd,#101c1950),url('https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_3.jpg?itok=4WhdJ_Ia') center/cover}
+.hero h1{font-size:clamp(40px,6vw,68px);max-width:720px;margin:15px 0}
+.hero p{font-size:20px;line-height:1.6;max-width:650px}
+.tag{color:#d9a94e;font-weight:bold;letter-spacing:2px}
+.btn{display:inline-block;background:#d9a94e;color:#193329;padding:14px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:15px}
+h2{font-size:35px;color:#234534;margin-top:8px}
+h3{color:#31533f}
+p{line-height:1.75}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:28px}
+.card{background:white;padding:23px;border-radius:13px;box-shadow:0 5px 20px #00000010}
+.num{font-size:39px;font-weight:bold;color:#b47d29}
+.photo{width:100%;height:230px;object-fit:cover;border-radius:12px}
+.caption{font-size:12px;color:#777;margin-top:7px}
+.dark{background:#203a30;color:white}
+.dark h2,.dark h3{color:#e9bd65}
+.dark .card{color:#26342c}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.quote{font-size:24px;font-style:italic;border-left:4px solid #d9a94e;padding-left:20px}
+.quiz button{display:block;width:100%;text-align:left;padding:13px;margin:10px 0;background:white;border:1px solid #ddd;border-radius:8px;cursor:pointer;font-size:15px}
+.quiz button:hover{background:#f5e7c9}
+footer{background:#193329;color:white;text-align:center;padding:30px}
+a{color:#9a681f}
+@media(max-width:700px){header{display:block}nav{margin-top:13px}nav a{margin:0 8px 0 0}.split{grid-template-columns:1fr}section{padding:45px 6%}}
+</style>
+</head>
+<body>
 
+<header>
+<strong>🌾 Food Insecurity in Syria</strong>
+<nav>
+<a href="#home">Home</a>
+<a href="#facts">Facts</a>
+<a href="#causes">Causes</a>
+<a href="#impact">Impact</a>
+<a href="#solutions">Solutions</a>
+<a href="#quiz">Quiz</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<div class="tag">A HUMANITARIAN CRISIS</div>
+<h1>Food Insecurity in Syria</h1>
+<p>Behind every number, there is a family. Millions of Syrians struggle to access enough safe and nutritious food.</p>
+<a class="btn" href="#facts">Explore the Story ↓</a>
+</div>
+</section>
+
+<section id="facts">
+<div class="tag">THE SITUATION</div>
+<h2>Understanding the Crisis</h2>
+<p>Food insecurity means people do not have reliable access to enough safe and nutritious food. In Syria, years of conflict, poverty and rising prices have made daily life difficult for many families.</p>
+<div class="grid">
+<div class="card">
+<div class="num">13.3M</div>
+<h3>People</h3>
+<p>People in Syria experience food insecurity, according to the figure used in this project.</p>
+</div>
+<div class="card">
+<h3>Food Prices</h3>
+<p>Rising prices make it harder for families to buy bread, rice, vegetables and other basic foods.</p>
+</div>
+<div class="card">
+<h3>Displacement</h3>
+<p>Many people have been forced to leave their homes and struggle to rebuild their lives.</p>
+</div>
+</div>
+</section>
+
+<section class="dark" id="causes">
+<div class="tag">WHY DOES IT HAPPEN?</div>
+<h2>Major Causes</h2>
+<div class="grid">
+<div class="card">
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_3.jpg?itok=4WhdJ_Ia" alt="Syrian child receiving food assistance">
+<h3>Conflict and Displacement</h3>
+<p>Conflict has forced families to leave their homes and damaged farms, markets and infrastructure.</p>
+</div>
+<div class="card">
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_2.jpg?itok=Fh-lD4NW" alt="Syrian mother with her children">
+<h3>Poverty</h3>
+<p>Many families do not have enough income to afford their daily needs.</p>
+</div>
+<div class="card">
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_4.jpg?itok=bK-pOQRu" alt="Syrian mother in her home">
+<h3>Difficult Living Conditions</h3>
+<p>Many families live with limited resources and struggle to meet their basic needs.</p>
+</div>
+<div class="card">
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_12.jpg?itok=5J5rMXtg" alt="Syrian children">
+<h3>High Food Prices</h3>
+<p>Rising food prices make it difficult for families to buy enough food.</p>
+</div>
+</div>
+<p class="caption">Documentary photographs: World Food Programme (WFP), Syria.</p>
+</section>
+
+<section id="impact">
+<div class="tag">THE HUMAN SIDE</div>
+<h2>Impact on Syrian Families</h2>
+<div class="split">
+<div>
+<h3>Food insecurity affects everyday life.</h3>
+<p><b>Children:</b> Not getting enough nutritious food can affect their health and growth.</p>
+<p><b>Parents:</b> Some parents reduce their own meals so their children can eat.</p>
+<p><b>Communities:</b> Poverty and food shortages make recovery more difficult.</p>
+</div>
+<div>
+<img class="photo" style="height:330px" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_2.jpg?itok=Fh-lD4NW" alt="Syrian mother and children">
+<p class="caption">A Syrian mother with her children. Photo: WFP.</p>
+</div>
+</div>
+</section>
+
+<section class="dark" id="solutions">
+<div class="tag">A WAY FORWARD</div>
+<h2>Possible Solutions</h2>
+<div class="grid">
+<div class="card"><h3>Food Assistance</h3><p>Provide food and financial support to families in need.</p></div>
+<div class="card"><h3>Support Farmers</h3><p>Help farmers access seeds, water and tools.</p></div>
+<div class="card"><h3>Job Opportunities</h3><p>Create jobs so families can support themselves.</p></div>
+<div class="card"><h3>Humanitarian Support</h3><p>Organizations such as WFP help vulnerable families access food.</p></div>
+</div>
+<p class="quote">"Every family deserves access to enough safe and nutritious food."</p>
+</section>
+
+<section id="quiz">
+<div class="tag">TEST YOUR KNOWLEDGE</div>
+<h2>Quick Quiz</h2>
+<div class="card quiz">
+<h3>1. What does food insecurity mean?</h3>
+<button onclick="check(1,false)">A. Having many restaurants</button>
+<button onclick="check(1,true)">B. Not having reliable access to enough food</button>
+<button onclick="check(1,false)">C. Eating too much food</button>
+<p id="answer1"></p>
+<hr>
+<h3>2. Which is a cause of food insecurity in Syria?</h3>
+<button onclick="check(2,true)">A. Poverty and high food prices</button>
+<button onclick="check(2,false)">B. Too many supermarkets</button>
+<button onclick="check(2,false)">C. More holidays</button>
+<p id="answer2"></p>
+</div>
+</section>
+
+<section>
+<div class="tag">FINAL MESSAGE</div>
+<h2>Every Family Deserves Food Security</h2>
+<p>Food insecurity is not only about food. It is about health, dignity, education and the future. Supporting Syrian families can help build a better tomorrow.</p>
+<h3>Thank you for listening!</h3>
+</section>
+
+<section>
+<h2>References</h2>
+<p>World Food Programme (WFP). (2021). <i>2021 in photos: People at the heart of one of Syria's toughest years.</i></p>
+<p><a href="https://www.wfp.org/stories/2021-photos-people-heart-one-syrias-toughest-years" target="_blank">Read the WFP photo story</a></p>
+<p><a href="https://www.wfp.org/countries/syrian-arab-republic" target="_blank">World Food Programme – Syria</a></p>
+<p class="caption">Photographs credited to the World Food Programme. The 13.3 million figure should be checked against the course source before presenting.</p>
+</section>
+
+<footer>🌾 Food Insecurity in Syria | Humanity • Awareness • Hope</footer>
+
+<script>
+function check(n,correct){
+let el=document.getElementById("answer"+n);
+el.textContent=correct?"✅ Correct! Excellent!":"❌ Try again!";
+el.style.color=correct?"green":"red";
+}
+</script>
+</body>
+</html>
