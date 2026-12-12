@@ -4,121 +4,253 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Food Insecurity in Syria</title>
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#f5f2eb;color:#26342c}
-header{background:#193329;color:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+body{
+ margin:0;font-family:Arial,sans-serif;
+ background:#f5f2eb;color:#26342c
+}
+header{
+ background:#193329;color:white;padding:17px 6%;
+ display:flex;justify-content:space-between;
+ align-items:center;position:sticky;top:0;z-index:10;
+ flex-wrap:wrap;gap:12px
+}
 header strong{font-size:20px}
-nav a{color:white;text-decoration:none;margin-left:12px;font-size:13px}
-section{padding:65px 8%;scroll-margin-top:70px}
-.hero{min-height:550px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#101c19dd,#101c1950),url('https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_3.jpg?itok=4WhdJ_Ia') center/cover}
-.hero h1{font-size:clamp(40px,6vw,68px);max-width:720px;margin:15px 0}
+nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e9bd65}
+.lang-btn{
+ background:#d9a94e;color:#193329;border:0;
+ padding:9px 14px;border-radius:7px;
+ font-weight:bold;cursor:pointer
+}
+section{padding:65px 8%;scroll-margin-top:85px}
+.hero{
+ min-height:550px;display:flex;align-items:center;color:white;
+ background:linear-gradient(90deg,#101c19ee,#101c1950),
+ url('https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_3.jpg?itok=4WhdJ_Ia') center/cover
+}
+.hero h1{font-size:clamp(40px,6vw,68px);max-width:720px}
 .hero p{font-size:20px;line-height:1.6;max-width:650px}
-.tag{color:#d9a94e;font-weight:bold;letter-spacing:2px}
-.btn{display:inline-block;background:#d9a94e;color:#193329;padding:14px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:15px}
+.tag{color:#b47d29;font-weight:bold;letter-spacing:2px}
+.btn{
+ display:inline-block;background:#d9a94e;color:#193329;
+ padding:14px 23px;border-radius:7px;
+ text-decoration:none;font-weight:bold;margin-top:15px
+}
 h2{font-size:35px;color:#234534;margin-top:8px}
 h3{color:#31533f}
 p{line-height:1.75}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:28px}
-.card{background:white;padding:23px;border-radius:13px;box-shadow:0 5px 20px #00000010}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:22px;margin-top:28px
+}
+.card{
+ background:white;padding:23px;border-radius:13px;
+ box-shadow:0 5px 20px #00000010
+}
 .num{font-size:39px;font-weight:bold;color:#b47d29}
-.photo{width:100%;height:230px;object-fit:cover;border-radius:12px}
+.photo{
+ width:100%;height:230px;object-fit:cover;
+ border-radius:12px
+}
 .caption{font-size:12px;color:#777;margin-top:7px}
 .dark{background:#203a30;color:white}
 .dark h2,.dark h3{color:#e9bd65}
 .dark .card{color:#26342c}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.quote{font-size:24px;font-style:italic;border-left:4px solid #d9a94e;padding-left:20px}
-.quiz button{display:block;width:100%;text-align:left;padding:13px;margin:10px 0;background:white;border:1px solid #ddd;border-radius:8px;cursor:pointer;font-size:15px}
+.split{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:35px;align-items:center
+}
+.quote{
+ font-size:24px;font-style:italic;
+ border-left:4px solid #d9a94e;padding-left:20px
+}
+.quiz button{
+ display:block;width:100%;text-align:left;padding:13px;
+ margin:10px 0;background:white;border:1px solid #ddd;
+ border-radius:8px;cursor:pointer;font-size:15px
+}
 .quiz button:hover{background:#f5e7c9}
-footer{background:#193329;color:white;text-align:center;padding:30px}
+#answer1,#answer2{font-weight:bold}
+.creator{
+ display:grid;grid-template-columns:260px 1fr;
+ gap:35px;align-items:center
+}
+.creator img{
+ width:100%;max-width:260px;aspect-ratio:1/1;
+ object-fit:cover;border-radius:50%;
+ border:5px solid #d9a94e;
+ box-shadow:0 8px 25px #0003
+}
+.creator-card{
+ background:white;padding:30px;border-radius:15px;
+ box-shadow:0 5px 20px #00000010
+}
+.creator-name{font-size:34px;color:#234534;margin-bottom:5px}
+.creator-role{color:#b47d29;font-weight:bold;letter-spacing:1px}
+footer{
+ background:#193329;color:white;text-align:center;padding:30px
+}
 a{color:#9a681f}
-@media(max-width:700px){header{display:block}nav{margin-top:13px}nav a{margin:0 8px 0 0}.split{grid-template-columns:1fr}section{padding:45px 6%}}
+@media(max-width:700px){
+ header{display:block}
+ nav{margin-top:15px;gap:10px}
+ nav a{font-size:12px}
+ section{padding:45px 6%}
+ .split,.creator{grid-template-columns:1fr}
+ .creator img{max-width:210px}
+ h2{font-size:29px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
 <strong>🌾 Food Insecurity in Syria</strong>
+
 <nav>
-<a href="#home">Home</a>
-<a href="#facts">Facts</a>
-<a href="#causes">Causes</a>
-<a href="#impact">Impact</a>
-<a href="#solutions">Solutions</a>
-<a href="#quiz">Quiz</a>
+<a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+<a href="#facts" data-en="Facts" data-ar="حقائق">Facts</a>
+<a href="#causes" data-en="Causes" data-ar="الأسباب">Causes</a>
+<a href="#impact" data-en="Impact" data-ar="التأثير">Impact</a>
+<a href="#solutions" data-en="Solutions" data-ar="الحلول">Solutions</a>
+<a href="#quiz" data-en="Quiz" data-ar="اختبار">Quiz</a>
+<a href="#creator" data-en="Creator" data-ar="صاحب المشروع">Creator</a>
+<button class="lang-btn" onclick="toggleLanguage()">العربية</button>
 </nav>
 </header>
 
 <section class="hero" id="home">
 <div>
-<div class="tag">A HUMANITARIAN CRISIS</div>
-<h1>Food Insecurity in Syria</h1>
-<p>Behind every number, there is a family. Millions of Syrians struggle to access enough safe and nutritious food.</p>
-<a class="btn" href="#facts">Explore the Story ↓</a>
+<div class="tag" data-en="A HUMANITARIAN CRISIS" data-ar="أزمة إنسانية">
+A HUMANITARIAN CRISIS
+</div>
+<h1 data-en="Food Insecurity in Syria" data-ar="انعدام الأمن الغذائي في سوريا">
+Food Insecurity in Syria
+</h1>
+<p data-en="Behind every number, there is a family. Millions of Syrians struggle to access enough safe and nutritious food."
+data-ar="خلف كل رقم توجد عائلة. يعاني ملايين السوريين من صعوبة الحصول على غذاء كافٍ وآمن ومغذٍ.">
+Behind every number, there is a family. Millions of Syrians struggle to access enough safe and nutritious food.
+</p>
+<a class="btn" href="#facts" data-en="Explore the Story ↓" data-ar="اكتشف القصة ↓">
+Explore the Story ↓
+</a>
 </div>
 </section>
 
 <section id="facts">
-<div class="tag">THE SITUATION</div>
-<h2>Understanding the Crisis</h2>
-<p>Food insecurity means people do not have reliable access to enough safe and nutritious food. In Syria, years of conflict, poverty and rising prices have made daily life difficult for many families.</p>
+<div class="tag" data-en="THE SITUATION" data-ar="الوضع الحالي">THE SITUATION</div>
+<h2 data-en="Understanding the Crisis" data-ar="فهم الأزمة">Understanding the Crisis</h2>
+<p data-en="Food insecurity means people do not have reliable access to enough safe and nutritious food. In Syria, years of conflict, poverty and rising prices have made daily life difficult for many families."
+data-ar="يعني انعدام الأمن الغذائي أن الناس لا يستطيعون الحصول بشكل مستمر على غذاء كافٍ وآمن ومغذٍ. في سوريا، جعل الصراع والفقر وارتفاع الأسعار الحياة اليومية صعبة على عائلات كثيرة.">
+Food insecurity means people do not have reliable access to enough safe and nutritious food. In Syria, years of conflict, poverty and rising prices have made daily life difficult for many families.
+</p>
+
 <div class="grid">
 <div class="card">
 <div class="num">13.3M</div>
-<h3>People</h3>
-<p>People in Syria experience food insecurity, according to the figure used in this project.</p>
+<h3 data-en="People" data-ar="شخص">People</h3>
+<p data-en="People in Syria experience food insecurity, according to the figure used in this project."
+data-ar="يعاني أشخاص في سوريا من انعدام الأمن الغذائي، وفق الرقم المستخدم في هذا المشروع.">
+People in Syria experience food insecurity, according to the figure used in this project.
+</p>
 </div>
+
 <div class="card">
-<h3>Food Prices</h3>
-<p>Rising prices make it harder for families to buy bread, rice, vegetables and other basic foods.</p>
+<h3 data-en="Food Prices" data-ar="أسعار الغذاء">Food Prices</h3>
+<p data-en="Rising prices make it harder for families to buy bread, rice, vegetables and other basic foods."
+data-ar="تجعل الأسعار المرتفعة شراء الخبز والأرز والخضروات والأطعمة الأساسية أكثر صعوبة للعائلات.">
+Rising prices make it harder for families to buy bread, rice, vegetables and other basic foods.
+</p>
 </div>
+
 <div class="card">
-<h3>Displacement</h3>
-<p>Many people have been forced to leave their homes and struggle to rebuild their lives.</p>
+<h3 data-en="Displacement" data-ar="النزوح">Displacement</h3>
+<p data-en="Many people have been forced to leave their homes and struggle to rebuild their lives."
+data-ar="اضطر كثير من الناس إلى ترك منازلهم ويواجهون صعوبة في إعادة بناء حياتهم.">
+Many people have been forced to leave their homes and struggle to rebuild their lives.
+</p>
 </div>
 </div>
 </section>
 
 <section class="dark" id="causes">
-<div class="tag">WHY DOES IT HAPPEN?</div>
-<h2>Major Causes</h2>
+<div class="tag" data-en="WHY DOES IT HAPPEN?" data-ar="لماذا تحدث الأزمة؟">WHY DOES IT HAPPEN?</div>
+<h2 data-en="Major Causes" data-ar="الأسباب الرئيسية">Major Causes</h2>
+
 <div class="grid">
 <div class="card">
-<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_3.jpg?itok=4WhdJ_Ia" alt="Syrian child receiving food assistance">
-<h3>Conflict and Displacement</h3>
-<p>Conflict has forced families to leave their homes and damaged farms, markets and infrastructure.</p>
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_3.jpg?itok=4WhdJ_Ia" alt="Syrian humanitarian assistance">
+<h3 data-en="Conflict and Displacement" data-ar="الصراع والنزوح">Conflict and Displacement</h3>
+<p data-en="Conflict has forced families to leave their homes and damaged farms, markets and infrastructure."
+data-ar="أجبر الصراع العائلات على ترك منازلها وألحق الضرر بالمزارع والأسواق والبنية التحتية.">
+Conflict has forced families to leave their homes and damaged farms, markets and infrastructure.
+</p>
 </div>
+
 <div class="card">
-<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_2.jpg?itok=Fh-lD4NW" alt="Syrian mother with her children">
-<h3>Poverty</h3>
-<p>Many families do not have enough income to afford their daily needs.</p>
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_2.jpg?itok=Fh-lD4NW" alt="Syrian mother and children">
+<h3 data-en="Poverty" data-ar="الفقر">Poverty</h3>
+<p data-en="Many families do not have enough income to afford their daily needs."
+data-ar="لا تملك عائلات كثيرة دخلاً كافياً لتغطية احتياجاتها اليومية.">
+Many families do not have enough income to afford their daily needs.
+</p>
 </div>
+
 <div class="card">
-<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_4.jpg?itok=bK-pOQRu" alt="Syrian mother in her home">
-<h3>Difficult Living Conditions</h3>
-<p>Many families live with limited resources and struggle to meet their basic needs.</p>
+<img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_4.jpg?itok=bK-pOQRu" alt="Family in Syria">
+<h3 data-en="Difficult Living Conditions" data-ar="ظروف المعيشة الصعبة">Difficult Living Conditions</h3>
+<p data-en="Many families live with limited resources and struggle to meet their basic needs."
+data-ar="تعيش عائلات كثيرة بموارد محدودة وتواجه صعوبة في تلبية احتياجاتها الأساسية.">
+Many families live with limited resources and struggle to meet their basic needs.
+</p>
 </div>
+
 <div class="card">
 <img class="photo" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_12.jpg?itok=5J5rMXtg" alt="Syrian children">
-<h3>High Food Prices</h3>
-<p>Rising food prices make it difficult for families to buy enough food.</p>
+<h3 data-en="High Food Prices" data-ar="ارتفاع أسعار الغذاء">High Food Prices</h3>
+<p data-en="Rising food prices make it difficult for families to buy enough food."
+data-ar="يجعل ارتفاع أسعار الغذاء شراء كمية كافية من الطعام أمراً صعباً للعائلات.">
+Rising food prices make it difficult for families to buy enough food.
+</p>
 </div>
 </div>
 <p class="caption">Documentary photographs: World Food Programme (WFP), Syria.</p>
 </section>
 
 <section id="impact">
-<div class="tag">THE HUMAN SIDE</div>
-<h2>Impact on Syrian Families</h2>
+<div class="tag" data-en="THE HUMAN SIDE" data-ar="الجانب الإنساني">THE HUMAN SIDE</div>
+<h2 data-en="Impact on Syrian Families" data-ar="تأثير الأزمة على العائلات السورية">Impact on Syrian Families</h2>
+
 <div class="split">
 <div>
-<h3>Food insecurity affects everyday life.</h3>
-<p><b>Children:</b> Not getting enough nutritious food can affect their health and growth.</p>
-<p><b>Parents:</b> Some parents reduce their own meals so their children can eat.</p>
-<p><b>Communities:</b> Poverty and food shortages make recovery more difficult.</p>
+<h3 data-en="Food insecurity affects everyday life." data-ar="يؤثر انعدام الأمن الغذائي على الحياة اليومية.">
+Food insecurity affects everyday life.
+</h3>
+<p><b data-en="Children:" data-ar="الأطفال:">Children:</b>
+<span data-en="Not getting enough nutritious food can affect their health and growth."
+data-ar="عدم الحصول على غذاء مغذٍ كافٍ قد يؤثر على صحتهم ونموهم.">
+Not getting enough nutritious food can affect their health and growth.
+</span></p>
+
+<p><b data-en="Parents:" data-ar="الأهل:">Parents:</b>
+<span data-en="Some parents reduce their own meals so their children can eat."
+data-ar="يقلل بعض الأهل من وجباتهم حتى يتمكن أطفالهم من تناول الطعام.">
+Some parents reduce their own meals so their children can eat.
+</span></p>
+
+<p><b data-en="Communities:" data-ar="المجتمعات:">Communities:</b>
+<span data-en="Poverty and food shortages make recovery more difficult."
+data-ar="يجعل الفقر ونقص الغذاء التعافي أكثر صعوبة.">
+Poverty and food shortages make recovery more difficult.
+</span></p>
 </div>
+
 <div>
 <img class="photo" style="height:330px" src="https://www.wfp.org/sites/default/files/styles/media_embed/public/2021-12/SYR_2.jpg?itok=Fh-lD4NW" alt="Syrian mother and children">
 <p class="caption">A Syrian mother with her children. Photo: WFP.</p>
@@ -127,28 +259,67 @@ a{color:#9a681f}
 </section>
 
 <section class="dark" id="solutions">
-<div class="tag">A WAY FORWARD</div>
-<h2>Possible Solutions</h2>
+<div class="tag" data-en="A WAY FORWARD" data-ar="طريق نحو الحل">A WAY FORWARD</div>
+<h2 data-en="Possible Solutions" data-ar="الحلول الممكنة">Possible Solutions</h2>
+
 <div class="grid">
-<div class="card"><h3>Food Assistance</h3><p>Provide food and financial support to families in need.</p></div>
-<div class="card"><h3>Support Farmers</h3><p>Help farmers access seeds, water and tools.</p></div>
-<div class="card"><h3>Job Opportunities</h3><p>Create jobs so families can support themselves.</p></div>
-<div class="card"><h3>Humanitarian Support</h3><p>Organizations such as WFP help vulnerable families access food.</p></div>
+<div class="card">
+<h3 data-en="Food Assistance" data-ar="المساعدات الغذائية">Food Assistance</h3>
+<p data-en="Provide food and financial support to families in need."
+data-ar="تقديم الغذاء والدعم المالي للعائلات المحتاجة.">
+Provide food and financial support to families in need.
+</p>
 </div>
-<p class="quote">"Every family deserves access to enough safe and nutritious food."</p>
+
+<div class="card">
+<h3 data-en="Support Farmers" data-ar="دعم المزارعين">Support Farmers</h3>
+<p data-en="Help farmers access seeds, water and tools."
+data-ar="مساعدة المزارعين في الحصول على البذور والمياه والأدوات.">
+Help farmers access seeds, water and tools.
+</p>
+</div>
+
+<div class="card">
+<h3 data-en="Job Opportunities" data-ar="فرص العمل">Job Opportunities</h3>
+<p data-en="Create jobs so families can support themselves."
+data-ar="توفير فرص عمل حتى تتمكن العائلات من إعالة نفسها.">
+Create jobs so families can support themselves.
+</p>
+</div>
+
+<div class="card">
+<h3 data-en="Humanitarian Support" data-ar="الدعم الإنساني">Humanitarian Support</h3>
+<p data-en="Organizations such as WFP help vulnerable families access food."
+data-ar="تساعد منظمات مثل برنامج الأغذية العالمي العائلات الأكثر ضعفاً في الحصول على الغذاء.">
+Organizations such as WFP help vulnerable families access food.
+</p>
+</div>
+</div>
+
+<p class="quote" data-en='"Every family deserves access to enough safe and nutritious food."'
+data-ar='"كل عائلة تستحق الحصول على غذاء كافٍ وآمن ومغذٍ."'>
+"Every family deserves access to enough safe and nutritious food."
+</p>
 </section>
 
 <section id="quiz">
-<div class="tag">TEST YOUR KNOWLEDGE</div>
-<h2>Quick Quiz</h2>
+<div class="tag" data-en="TEST YOUR KNOWLEDGE" data-ar="اختبر معلوماتك">TEST YOUR KNOWLEDGE</div>
+<h2 data-en="Quick Quiz" data-ar="اختبار سريع">Quick Quiz</h2>
+
 <div class="card quiz">
-<h3>1. What does food insecurity mean?</h3>
+<h3 data-en="1. What does food insecurity mean?" data-ar="1. ماذا يعني انعدام الأمن الغذائي؟">
+1. What does food insecurity mean?
+</h3>
 <button onclick="check(1,false)">A. Having many restaurants</button>
 <button onclick="check(1,true)">B. Not having reliable access to enough food</button>
 <button onclick="check(1,false)">C. Eating too much food</button>
 <p id="answer1"></p>
+
 <hr>
-<h3>2. Which is a cause of food insecurity in Syria?</h3>
+
+<h3 data-en="2. Which is a cause of food insecurity in Syria?" data-ar="2. ما أحد أسباب انعدام الأمن الغذائي في سوريا؟">
+2. Which is a cause of food insecurity in Syria?
+</h3>
 <button onclick="check(2,true)">A. Poverty and high food prices</button>
 <button onclick="check(2,false)">B. Too many supermarkets</button>
 <button onclick="check(2,false)">C. More holidays</button>
@@ -157,28 +328,96 @@ a{color:#9a681f}
 </section>
 
 <section>
-<div class="tag">FINAL MESSAGE</div>
-<h2>Every Family Deserves Food Security</h2>
-<p>Food insecurity is not only about food. It is about health, dignity, education and the future. Supporting Syrian families can help build a better tomorrow.</p>
-<h3>Thank you for listening!</h3>
+<div class="tag" data-en="FINAL MESSAGE" data-ar="رسالة أخيرة">FINAL MESSAGE</div>
+<h2 data-en="Every Family Deserves Food Security" data-ar="كل عائلة تستحق الأمن الغذائي">
+Every Family Deserves Food Security
+</h2>
+<p data-en="Food insecurity is not only about food. It is about health, dignity, education and the future. Supporting Syrian families can help build a better tomorrow."
+data-ar="انعدام الأمن الغذائي لا يتعلق بالطعام فقط، بل بالصحة والكرامة والتعليم والمستقبل. إن دعم العائلات السورية يمكن أن يساعد في بناء غد أفضل.">
+Food insecurity is not only about food. It is about health, dignity, education and the future. Supporting Syrian families can help build a better tomorrow.
+</p>
+<h3 data-en="Thank you for listening!" data-ar="شكراً لحسن استماعكم!">Thank you for listening!</h3>
+</section>
+
+<section id="creator" class="dark">
+<div class="tag" data-en="ABOUT THE CREATOR" data-ar="عن صاحب المشروع">ABOUT THE CREATOR</div>
+<h2 data-en="Meet the Creator" data-ar="تعرّف على صاحب المشروع">Meet the Creator</h2>
+
+<div class="creator">
+<img src="Rafi.jpeg.jpeg" alt="Rafi - Founder and Creator">
+
+<div class="creator-card">
+<div class="creator-name">Rafi</div>
+<div class="creator-role" data-en="FOUNDER & CREATOR" data-ar="المؤسس وصاحب المشروع">
+FOUNDER & CREATOR
+</div>
+<p data-en="This website was designed and developed by Rafi as an educational project to raise awareness about food insecurity in Syria."
+data-ar="تم تصميم وتطوير هذا الموقع بواسطة رافي كمشروع تعليمي يهدف إلى زيادة الوعي حول انعدام الأمن الغذائي في سوريا.">
+This website was designed and developed by Rafi as an educational project to raise awareness about food insecurity in Syria.
+</p>
+<p data-en="Thank you for visiting my project."
+data-ar="شكراً لزيارتكم مشروعي.">
+Thank you for visiting my project.
+</p>
+</div>
+</div>
 </section>
 
 <section>
-<h2>References</h2>
-<p>World Food Programme (WFP). (2021). <i>2021 in photos: People at the heart of one of Syria's toughest years.</i></p>
-<p><a href="https://www.wfp.org/stories/2021-photos-people-heart-one-syrias-toughest-years" target="_blank">Read the WFP photo story</a></p>
-<p><a href="https://www.wfp.org/countries/syrian-arab-republic" target="_blank">World Food Programme – Syria</a></p>
-<p class="caption">Photographs credited to the World Food Programme. The 13.3 million figure should be checked against the course source before presenting.</p>
+<h2 data-en="References" data-ar="المراجع">References</h2>
+<p>World Food Programme (WFP). (2021).
+<i>2021 in photos: People at the heart of one of Syria's toughest years.</i>
+</p>
+<p>
+<a href="https://www.wfp.org/stories/2021-photos-people-heart-one-syrias-toughest-years" target="_blank">
+Read the WFP photo story
+</a>
+</p>
+<p>
+<a href="https://www.wfp.org/countries/syrian-arab-republic" target="_blank">
+World Food Programme – Syria
+</a>
+</p>
+<p class="caption">
+Photographs credited to the World Food Programme. The 13.3 million figure should be checked against the course source before presenting.
+</p>
 </section>
 
-<footer>🌾 Food Insecurity in Syria | Humanity • Awareness • Hope</footer>
+<footer>
+🌾 Food Insecurity in Syria | Humanity • Awareness • Hope
+<br><br>
+Created by Rafi
+</footer>
 
 <script>
+let currentLanguage="en";
+
+function toggleLanguage(){
+ currentLanguage=currentLanguage==="en"?"ar":"en";
+
+ document.documentElement.lang=currentLanguage;
+ document.documentElement.dir=currentLanguage==="ar"?"rtl":"ltr";
+
+ document.querySelectorAll("[data-en]").forEach(element=>{
+  element.textContent=element.getAttribute("data-"+currentLanguage);
+ });
+
+ document.querySelector(".lang-btn").textContent=
+ currentLanguage==="en"?"العربية":"English";
+}
+
 function check(n,correct){
-let el=document.getElementById("answer"+n);
-el.textContent=correct?"✅ Correct! Excellent!":"❌ Try again!";
-el.style.color=correct?"green":"red";
+ let el=document.getElementById("answer"+n);
+
+ if(currentLanguage==="ar"){
+  el.textContent=correct?"✅ إجابة صحيحة! ممتاز!":"❌ حاول مرة أخرى!";
+ }else{
+  el.textContent=correct?"✅ Correct! Excellent!":"❌ Try again!";
+ }
+
+ el.style.color=correct?"green":"red";
 }
 </script>
+
 </body>
 </html>
